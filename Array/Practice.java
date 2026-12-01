@@ -218,6 +218,23 @@ public class Practice {
         // }
         // System.out.println(minEven);
 
-       
+        /* Round 1: Even Sum, Count & Average */
+
+        int arr[] = { 4, 7, 12, 9, 16, 3,2,3,4,5,5,6,6, 20, 5 };
+        int count = 0;
+        int sum = 0;
+        int target = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] % 2 == target) {
+                sum = sum + arr[i];
+                count++;
+               
+            }
+        }
+        double average = (double) sum / count;
+        System.out.println("Sum = " + sum);
+        System.out.println("Average = " + average);
+        System.out.println("Count = " + count);
     }
 }

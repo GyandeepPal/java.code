@@ -21,8 +21,7 @@ public class aggregation {
         // System.out.println("Count is " + count);
         // System.out.println("Average is " + average);
 
-        {
-            /* Odd numbers ka alag-alag calculation */}
+        /* Odd numbers ka alag-alag calculation */
 
         // int arr[] = { 2, 5, 8, 3, 10, 7, 4, 9 };
 
@@ -52,11 +51,10 @@ public class aggregation {
         // System.out.println("Odd Count = " + oddCount);
         // System.out.println("Odd Average = " + oddAvg);
 
-        {
-            /*
-             * Minimum Even Number, Maximum Odd Number, Minimum Odd
-             * Number
-             */}
+        /*
+         * Minimum Even Number, Maximum Odd Number, Minimum Odd
+         * Number
+         */
 
         // int arr[] = { 1, 2, 3, 4, 3, 5, 4, 6, 5, 7, 5 };
         // int evenMax = Integer.MIN_VALUE;
@@ -88,8 +86,7 @@ public class aggregation {
         // System.out.println(oddMax);
         // System.out.println(oddMin);
 
-        {
-            /* Second Largest Element */}
+        /* Second Largest Element */
 
         // int arr[] = { 12, 35, 1, 10, 34, 1 };
         // int arr[] = {10, 20, 20, 5, 15};
@@ -108,27 +105,25 @@ public class aggregation {
         // System.out.println(largest);
         // System.out.println(secondLargest);
 
-        {
-            /* With the else if condition */}
+        /* With the else if condition */
         // int arr[] = { 5, 5, 5, 5, 4, 6 };
         // int arr[] = { 30, 10, 50, 20, 40 };
         // int largest = Integer.MIN_VALUE;
         // int secondLargest = Integer.MIN_VALUE;
 
         // for (int i = 0; i < arr.length; i++) {
-        //     if (arr[i] > largest) {
-        //         secondLargest = largest;
-        //         largest = arr[i];
-        //     } else if (arr[i] < largest && arr[i] > secondLargest) {
-        //         secondLargest = arr[i];
-        //     }
+        // if (arr[i] > largest) {
+        // secondLargest = largest;
+        // largest = arr[i];
+        // } else if (arr[i] < largest && arr[i] > secondLargest) {
+        // secondLargest = arr[i];
+        // }
 
         // }
         // System.out.println(largest);
         // System.out.println(secondLargest);
 
-         {
-            /* Second Largest Even Number in an Array */}
+        /* Second Largest Even Number in an Array */
 
         // int arr[] = { 2, 8, 4, 12, 6, 10 };
         // int Largest = 0;
@@ -146,8 +141,7 @@ public class aggregation {
         // System.out.println("Largest = " + Largest);
         // System.out.println("Second Largest = " + secondLargest);
 
-        {
-            /* Second Smallest Even Number in an Array */}
+        /* Second Smallest Even Number in an Array */
         // int arr[] = { 18, 4, 12, 2, 8, 6 };
         // int smallest = Integer.MAX_VALUE;
         // int secondSmallest = Integer.MAX_VALUE;
@@ -165,8 +159,8 @@ public class aggregation {
         // System.out.println("Largest = " + smallest);
         // System.out.println("Second Smallest = " + secondSmallest);
         // System.out.println(". ");
-        {
-            /* Challenge: 3rd Largest Even Number */}
+
+        /* Challenge: 3rd Largest Even Number */
 
         // int arr[] = { 2, 18, 6, 12, 4, 20, 10, 16 };
         // int Largest = 0;
@@ -218,8 +212,8 @@ public class aggregation {
         // System.out.println("secondLargest " + secondLargest);
         // System.out.println("thirdLargest " + thirdLargest);
 
-        {
-            /* 3rd Smallest Even Number */}
+        /* 3rd Smallest Even Number */
+
         int arr[] = { 2, 18, 6, 12, 4, 20, 10, 16 };
         int Smallest = Integer.MAX_VALUE;
         int secondSmallest = Integer.MAX_VALUE;
@@ -239,9 +233,9 @@ public class aggregation {
                 }
             }
         }
-        System.out.println("Smallest. "+Smallest);
-        System.out.println("secondSmallest. "+secondSmallest);
-        System.out.println("thirdSmallest. "+thirdSmallest);
+        System.out.println("Smallest. " + Smallest);
+        System.out.println("secondSmallest. " + secondSmallest);
+        System.out.println("thirdSmallest. " + thirdSmallest);
 
     }
 }
