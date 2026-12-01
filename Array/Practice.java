@@ -244,23 +244,63 @@ public class Practice {
         // System.out.println((double) a / b);
         // System.out.println((int) 9.8);
 
+        // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int positive = 0;
+        // int negative = 0;
+        // int zero = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > 0) {
+
+        // positive++;
+
+        // } else if (arr[i] < 0) {
+        // negative++;
+        // } else if (arr[i] == 0) {
+        // zero++;
+        // }
+        // }
+        // System.out.println(positive);
+        // System.out.println(negative);
+        // System.out.println(zero);
+
+        // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int positiveSum = 0;
+        // int negativeSum = 0;
+        // int zeroSum = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > 0) {
+        // // positiveSum = positiveSum + arr[i];
+        // positiveSum+=arr[i];
+        // } else if (arr[i] < 0) {
+        // // negativeSum = negativeSum + arr[i];
+        // negativeSum+=arr[i];
+
+        // } else if (arr[i] == 0) {
+        // // zeroSum = zeroSum + arr[i];
+        // zeroSum+=arr[i];
+        // }
+        // }
+        // System.out.println("positiveSum "+positiveSum);
+        // System.out.println("negativeSum "+negativeSum);
+        // System.out.println("zeroSum "+zeroSum);
+
         int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
-        int positive = 0;
-        int negative = 0;
-        int zero = 0;
+        int evenSum = 0;
+        int evenCount = 0;
+        int oddSum = 0;
+        int oddCount = 0;
         for (int i = 0; i < arr.length; i++) {
-            if (arr[i] > 0) {
-
-                positive++;
-
-            } else if (arr[i] < 0) {
-                negative++;
-            } else if (arr[i] == 0) {
-                zero++;
+            if (arr[i] % 2 == 0) {
+                evenSum = evenSum + arr[i];
+                evenCount++;
+            } else  {
+                oddSum += arr[i];
+                oddCount++;
             }
         }
-        System.out.println(positive);
-        System.out.println(negative);
-        System.out.println(zero);
+        System.out.println(evenSum);
+        System.out.println(evenCount);
+        System.out.println(oddSum);
+        System.out.println(oddCount);
     }
 }
