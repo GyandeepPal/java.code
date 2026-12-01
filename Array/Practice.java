@@ -244,6 +244,7 @@ public class Practice {
         // System.out.println((double) a / b);
         // System.out.println((int) 9.8);
 
+        /* positive negative */
         // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
         // int positive = 0;
         // int negative = 0;
@@ -263,6 +264,7 @@ public class Practice {
         // System.out.println(negative);
         // System.out.println(zero);
 
+        /* positiveSum negativeSum */
         // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
         // int positiveSum = 0;
         // int negativeSum = 0;
@@ -284,23 +286,47 @@ public class Practice {
         // System.out.println("negativeSum "+negativeSum);
         // System.out.println("zeroSum "+zeroSum);
 
+        /* evenCount evenSum oddCount oddSum */
+        // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int evenSum = 0;
+        // int evenCount = 0;
+        // int oddSum = 0;
+        // int oddCount = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] % 2 == 0) {
+        // evenSum = evenSum + arr[i];
+        // evenCount++;
+        // } else {
+        // oddSum += arr[i];
+        // oddCount++;
+        // }
+        // }
+        // System.out.println(evenSum);
+        // System.out.println(evenCount);
+        // System.out.println(oddSum);
+        // System.out.println(oddCount);
+
+        /* Largest number, Smallest number, Total sum */
+
         int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
-        int evenSum = 0;
-        int evenCount = 0;
-        int oddSum = 0;
-        int oddCount = 0;
+        int max = Integer.MIN_VALUE;
+        int min = Integer.MAX_VALUE;
+        int sum = 0;
+
         for (int i = 0; i < arr.length; i++) {
-            if (arr[i] % 2 == 0) {
-                evenSum = evenSum + arr[i];
-                evenCount++;
-            } else  {
-                oddSum += arr[i];
-                oddCount++;
+            if (arr[i] > max) {
+                max = arr[i];
+               
+            } else if (arr[i] < min) {
+
+                min = arr[i];
+               
+
             }
+            sum += arr[i];
         }
-        System.out.println(evenSum);
-        System.out.println(evenCount);
-        System.out.println(oddSum);
-        System.out.println(oddCount);
+        System.out.println(max);
+        System.out.println(min);
+        System.out.println(sum);
     }
 }
