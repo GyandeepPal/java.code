@@ -220,21 +220,47 @@ public class Practice {
 
         /* Round 1: Even Sum, Count & Average */
 
-        int arr[] = { 4, 7, 12, 9, 16, 3,2,3,4,5,5,6,6, 20, 5 };
-        int count = 0;
-        int sum = 0;
-        int target = 0;
+        // int arr[] = { 4, 7, 12, 9, 16, 3,2,3,4,5,5,6,6, 20, 5 };
+        // int count = 0;
+        // int sum = 0;
+        // int target = 0;
 
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] % 2 == target) {
+        // sum = sum + arr[i];
+        // count++;
+
+        // }
+        // }
+        // double average = (double) sum / count;
+        // System.out.println("Sum = " + sum);
+        // System.out.println("Average = " + average);
+        // System.out.println("Count = " + count);
+
+        // int a = 17;
+        // int b = 4;
+
+        // System.out.println(a / b);
+        // System.out.println((double) a / b);
+        // System.out.println((int) 9.8);
+
+        int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        int positive = 0;
+        int negative = 0;
+        int zero = 0;
         for (int i = 0; i < arr.length; i++) {
-            if (arr[i] % 2 == target) {
-                sum = sum + arr[i];
-                count++;
-               
+            if (arr[i] > 0) {
+
+                positive++;
+
+            } else if (arr[i] < 0) {
+                negative++;
+            } else if (arr[i] == 0) {
+                zero++;
             }
         }
-        double average = (double) sum / count;
-        System.out.println("Sum = " + sum);
-        System.out.println("Average = " + average);
-        System.out.println("Count = " + count);
+        System.out.println(positive);
+        System.out.println(negative);
+        System.out.println(zero);
     }
 }
