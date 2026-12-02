@@ -347,30 +347,56 @@ public class Practice {
         // System.out.println(max);
         // System.out.println(min);
 
-        int arr[] = { -5, 8, -2, 3 };
+        // int arr[] = {-10, -5, -2, -18};
 
-        int max = Integer.MIN_VALUE;
-        int min = Integer.MAX_VALUE;
-        boolean foundPositive = false;
+        // int max = Integer.MIN_VALUE;
+        // int min = Integer.MAX_VALUE;
+        // boolean foundPositive = false;
 
+        // for (int i = 0; i < arr.length; i++) {
+
+        // if (arr[i] > max) {
+        // max = arr[i];
+        // }
+
+        // if (arr[i] < min) {
+        // min = arr[i];
+        // }
+
+        // if (arr[i] > 0) {
+        // foundPositive = true;
+        // }
+        // }
+
+        // System.out.println("Maximum = " + max);
+        // System.out.println("Minimum = " + min);
+        // System.out.println("Found Positive = " + foundPositive);
+
+        /* Maximum Positive, Minimum Negative, Positive Count, Negative Count */
+        int arr[] = { 5, -8, 12, 0, -3, 7, 0, -15 };
+        int maxPositive = Integer.MIN_VALUE;
+        int minNegative = Integer.MAX_VALUE;
+        int positiveCount = 0;
+        int negativeCount = 0;
         for (int i = 0; i < arr.length; i++) {
+            if (arr[i] > maxPositive) {
 
-            if (arr[i] > max) {
-                max = arr[i];
+                maxPositive = arr[i];
+            }
+            if (arr[i] < minNegative) {
+                minNegative = arr[i];
+            }
+            if (arr[i] > positiveCount) {
+                positiveCount++;
+            }
+            if (arr[i] < negativeCount) {
+                negativeCount++;
             }
 
-            if (arr[i] < min) {
-                min = arr[i];
-            }
-
-            if (arr[i] > 0) {
-                foundPositive = true;
-            }
         }
-
-        System.out.println("Maximum = " + max);
-        System.out.println("Minimum = " + min);
-        System.out.println("Found Positive = " + foundPositive);
-
+        System.out.println(maxPositive);
+        System.out.println(minNegative);
+        System.out.println(positiveCount);
+        System.out.println(negativeCount);
     }
 }
