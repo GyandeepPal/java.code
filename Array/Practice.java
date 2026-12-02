@@ -373,30 +373,66 @@ public class Practice {
         // System.out.println("Found Positive = " + foundPositive);
 
         /* Maximum Positive, Minimum Negative, Positive Count, Negative Count */
-        int arr[] = { 5, -8, 12, 0, -3, 7, 0, -15 };
-        int maxPositive = Integer.MIN_VALUE;
-        int minNegative = Integer.MAX_VALUE;
-        int positiveCount = 0;
-        int negativeCount = 0;
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] > maxPositive) {
+        // int arr[] = { 5, -8, 12, 0, -3, 7, 0, -15 };
+        // int maxPositive = Integer.MIN_VALUE;
+        // int minNegative = Integer.MAX_VALUE;
+        // int positiveCount = 0;
+        // int negativeCount = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > maxPositive) {
 
-                maxPositive = arr[i];
+        // maxPositive = arr[i];
+        // }
+        // if (arr[i] < minNegative) {
+        // minNegative = arr[i];
+        // }
+        // if (arr[i] > positiveCount) {
+        // positiveCount++;
+        // }
+        // if (arr[i] < negativeCount) {
+        // negativeCount++;
+        // }
+
+        // }
+        // System.out.println(maxPositive);
+        // System.out.println(minNegative);
+        // System.out.println(positiveCount);
+        // System.out.println(negativeCount);
+
+        /* Separate Sum + Count + Average */
+
+        int arr[] = { 10, -5, 20, -8, 0, 15, -2, 6 };
+        int PositiveSum = 0;
+        int NegativeSum = 0;
+        int PositiveCount = 0;
+        int NegativeCount = 0;
+
+        double PositiveAverage = 0.0;
+        double NegativeAverage = 0.0;
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] > 0) {
+                PositiveSum += arr[i];
+                PositiveCount++;
             }
-            if (arr[i] < minNegative) {
-                minNegative = arr[i];
-            }
-            if (arr[i] > positiveCount) {
-                positiveCount++;
-            }
-            if (arr[i] < negativeCount) {
-                negativeCount++;
+
+            if (arr[i] < 0) {
+                NegativeSum += arr[i];
+                NegativeCount++;
             }
 
         }
-        System.out.println(maxPositive);
-        System.out.println(minNegative);
-        System.out.println(positiveCount);
-        System.out.println(negativeCount);
+        if (PositiveCount > 0) {
+            PositiveAverage = (double) PositiveSum / PositiveCount;
+        }
+
+        if (NegativeCount > 0) {
+            NegativeAverage = (double) NegativeSum / NegativeCount;
+        }
+        System.out.println(PositiveSum);
+        System.out.println(NegativeSum);
+        System.out.println(PositiveCount);
+        System.out.println(NegativeCount);
+        System.out.println(PositiveAverage);
+        System.out.println(NegativeAverage);
     }
 }
