@@ -308,25 +308,69 @@ public class Practice {
 
         /* Largest number, Smallest number, Total sum */
 
-        int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int max = Integer.MIN_VALUE;
+        // int min = Integer.MAX_VALUE;
+        // int sum = 0;
+
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > max) {
+        // max = arr[i];
+
+        // } else if (arr[i] < min) {
+
+        // min = arr[i];
+
+        // }
+        // sum += arr[i];
+        // }
+        // System.out.println(max);
+        // System.out.println(min);
+        // System.out.println(sum);
+
+        /* Largest number, Smallest number */
+
+        // int arr[] = { 4, -7, 0, 12, -9, 16, 0, -3, 20, 5 };
+        // int max = Integer.MIN_VALUE;
+        // int min = Integer.MAX_VALUE;
+
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > max) {
+        // max = arr[i];
+
+        // } else if (arr[i] < min) {
+
+        // min = arr[i];
+
+        // }
+        // }
+        // System.out.println(max);
+        // System.out.println(min);
+
+        int arr[] = { -5, 8, -2, 3 };
+
         int max = Integer.MIN_VALUE;
         int min = Integer.MAX_VALUE;
-        int sum = 0;
+        boolean foundPositive = false;
 
         for (int i = 0; i < arr.length; i++) {
+
             if (arr[i] > max) {
                 max = arr[i];
-               
-            } else if (arr[i] < min) {
-
-                min = arr[i];
-               
-
             }
-            sum += arr[i];
+
+            if (arr[i] < min) {
+                min = arr[i];
+            }
+
+            if (arr[i] > 0) {
+                foundPositive = true;
+            }
         }
-        System.out.println(max);
-        System.out.println(min);
-        System.out.println(sum);
+
+        System.out.println("Maximum = " + max);
+        System.out.println("Minimum = " + min);
+        System.out.println("Found Positive = " + foundPositive);
+
     }
 }
