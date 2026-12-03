@@ -451,24 +451,39 @@ public class Practice {
         // System.out.println(secondLargest);
 
         /* Largest Positive, Second Largest Positive ,Third Largest Positive */
-        int arr[] = { -12, 45, 20, -5, 45, 30, 0, 15 };
-        int largestPositive = 0;
-        int secondPositive = 0;
-        int thirdPisitive = 0;
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] > 0 && arr[i] > largestPositive) {
-                thirdPisitive = secondPositive;
-                secondPositive = largestPositive;
-                largestPositive = arr[i];
-            } else if (arr[i] > 0 && arr[i] < largestPositive && arr[i] > secondPositive) {
-                thirdPisitive = secondPositive;
-                secondPositive = arr[i];
-            } else if (arr[i] > 0 && arr[i] < secondPositive && arr[i] > thirdPisitive) {
-                thirdPisitive = arr[i];
-            }
+        // int arr[] = { -12, 45, 20, -5, 45, 30, 0, 15 };
+        // int largestPositive = 0;
+        // int secondPositive = 0;
+        // int thirdPisitive = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] > 0 && arr[i] > largestPositive) {
+        // thirdPisitive = secondPositive;
+        // secondPositive = largestPositive;
+        // largestPositive = arr[i];
+        // } else if (arr[i] > 0 && arr[i] < largestPositive && arr[i] > secondPositive)
+        // {
+        // thirdPisitive = secondPositive;
+        // secondPositive = arr[i];
+        // } else if (arr[i] > 0 && arr[i] < secondPositive && arr[i] > thirdPisitive) {
+        // thirdPisitive = arr[i];
+        // }
+        // }
+        // System.out.println(largestPositive);
+        // System.out.println(secondPositive);
+        // System.out.println(thirdPisitive);
+
+        int arr[] = { 10, 20, 30, 40, 50 };
+
+        int temp = arr[arr.length - 1];
+
+        for (int i = arr.length - 1; i > 0; i--) {
+            arr[i] = arr[i - 1];
         }
-        System.out.println(largestPositive);
-        System.out.println(secondPositive);
-        System.out.println(thirdPisitive);
+
+        arr[0] = temp;
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print(arr[i] + " ");
+        }
+
     }
 }
