@@ -485,15 +485,31 @@ public class Practice {
         // System.out.print(arr[i] + " ");
         // }
 
-        int arr[] = { 10, 20, 30, 40 };
-        int temp = arr[arr.length - 1];
+        // int arr[] = { 10, 20, 30, 40 };
+        // int temp = arr[arr.length - 1];
 
-        for (int i = arr.length - 1; i > 0; i--) {
-            arr[i] = arr[i - 1];
-        }
-        arr[0] = temp;
+        // for (int i = arr.length - 1; i > 0; i--) {
+        // arr[i] = arr[i - 1];
+        // }
+        // arr[0] = temp;
+        // for (int i = 0; i < arr.length; i++) {
+        // System.out.print(arr[i] + " ");
+        // }
+
+        /* Remove Duplicate Elements */
+
+        int arr[] = { 10, 20, 10, 30, 20, 40, 30 };
+
         for (int i = 0; i < arr.length; i++) {
-            System.out.print(arr[i] + " ");
+            boolean duplicate = false;
+            for (int j = 0; j < i; j++) {
+                if (arr[i] == arr[j]) {
+                    duplicate = true;
+                }
+            }
+            if (!duplicate) {
+                System.out.println(arr[i] + " ");
+            }
         }
 
     }
