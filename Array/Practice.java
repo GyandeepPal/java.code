@@ -515,19 +515,51 @@ public class Practice {
 
         /* Remove Duplicate Elements */
 
-        int arr[] = { 5, 8, 5, 2, 8, 9 };
-        for (int i = 0; i < arr.length; i++) {
-            boolean duplicate = false;
-            for (int j = 0; j < i; j++) {
-                if (arr[i] == arr[j]) {
-                    duplicate = true;
-                    break;
-                }
-            }
-            if (!duplicate) {
-                System.out.println(arr[i] + " ");
-            }
-        }
+        // int arr[] = { 5, 8, 5, 2, 8, 9 };
+        // for (int i = 0; i < arr.length; i++) {
+        // boolean duplicate = false;
+        // for (int j = 0; j < i; j++) {
+        // if (arr[i] == arr[j]) {
+        // duplicate = true;
+        // break;
+        // }
+        // }
+        // if (!duplicate) {
+        // System.out.println(arr[i] + " ");
+        // }
+        // }
 
+        /* Missing Number */
+
+        // int arr[] = {1, 2, 3, 5, 6};
+        // int sum =0;
+        // for(int i=0; i<arr.length;i++){
+        // sum=sum +arr[i];
+
+        // }
+        // int n=6;
+        // int expectedSum =n*(n+1)/2;
+        // int Missing =expectedSum-sum;
+        // System.out.println("Missing Number: "+Missing);
+
+        // int arr[] = { 1, 2, 4, 5 };
+        // int sum = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        //     sum += arr[i];
+        // }
+        // int n = 5;
+        // int expectedSum = n * (n + 1) / 2;
+        // int Missing = expectedSum - sum;
+        // System.out.println("Missing Number: " + Missing);
+
+        int arr[] = {1, 2, 3, 4, 6, 7};
+        int sum =0;
+        for(int i=0;i<arr.length;i++){
+            sum+=arr[i];
+        }
+        int n=7;
+        int expectedSum=n*(n+1)/2;
+        int Missing=expectedSum-sum;
+         System.out.println("Missing Number: " + Missing);
     }
 }
