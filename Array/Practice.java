@@ -545,21 +545,42 @@ public class Practice {
         // int arr[] = { 1, 2, 4, 5 };
         // int sum = 0;
         // for (int i = 0; i < arr.length; i++) {
-        //     sum += arr[i];
+        // sum += arr[i];
         // }
         // int n = 5;
         // int expectedSum = n * (n + 1) / 2;
         // int Missing = expectedSum - sum;
         // System.out.println("Missing Number: " + Missing);
 
-        int arr[] = {1, 2, 3, 4, 6, 7};
-        int sum =0;
-        for(int i=0;i<arr.length;i++){
-            sum+=arr[i];
+        // int arr[] = { 1, 2, 3, 4, 6, 7 };
+        // int sum = 0;
+        // for (int i = 0; i < arr.length; i++) {
+        // sum += arr[i];
+        // }
+        // int n = 7;
+        // int expectedSum = n * (n + 1) / 2;
+        // int Missing = expectedSum - sum;
+        // System.out.println("Missing Number: " + Missing);
+
+        /* Count Duplicate Elements */
+        int arr[] = { 10, 20, 10, 30, 20, 40, 10 };
+
+        boolean visited[] = new boolean[arr.length];
+        for (int i = 0; i < arr.length; i++) {
+            if (visited[i]) {
+                continue;
+            }
+            int count = 1;
+            for (int j = i + 1; j < arr.length; j++) {
+                if (arr[i] == arr[j]) {
+                    count++;
+                    visited[j] = true;
+                }
+            }
+            if (count > 1) {
+                System.out.println(arr[i] + " = " + count + " times");
+            }
         }
-        int n=7;
-        int expectedSum=n*(n+1)/2;
-        int Missing=expectedSum-sum;
-         System.out.println("Missing Number: " + Missing);
+
     }
 }
