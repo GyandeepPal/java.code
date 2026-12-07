@@ -651,50 +651,67 @@ public class Practice {
         // System.out.println("thirdSmallest " + thirdSmallest);
         // System.out.println("fourthSmallest " + fourthSmallest);
 
-        int array[] = { 12, 3, 4, 6, 1, 45, 56, 665, 456, 64, };
-        int Smallest = Integer.MAX_VALUE;
-        int secondSmallest = Integer.MAX_VALUE;
-        int thirdSmallest = Integer.MAX_VALUE;
-        int fourthSmallest = Integer.MAX_VALUE;
-        int fivthSmallest = Integer.MAX_VALUE;
-        
-        for (int index = 0; index < array.length; index++) {
-            if (array[index] < Smallest) {
-                fivthSmallest = fourthSmallest;
-                fourthSmallest = thirdSmallest;
-                thirdSmallest = secondSmallest;
-                secondSmallest = Smallest;
-                Smallest = array[index];
-            }
-            
-            else if (array[index] > Smallest && array[index] < secondSmallest) {
-                fivthSmallest = fourthSmallest;
-                fourthSmallest = thirdSmallest;
-                thirdSmallest = secondSmallest;
-                secondSmallest = array[index];
+        // int array[] = { 12, 3, 4, 6, 1, 45, 56, 665, 456, 64, };
+        // int Smallest = Integer.MAX_VALUE;
+        // int secondSmallest = Integer.MAX_VALUE;
+        // int thirdSmallest = Integer.MAX_VALUE;
+        // int fourthSmallest = Integer.MAX_VALUE;
+        // int fivthSmallest = Integer.MAX_VALUE;
+
+        // for (int index = 0; index < array.length; index++) {
+        // if (array[index] < Smallest) {
+        // fivthSmallest = fourthSmallest;
+        // fourthSmallest = thirdSmallest;
+        // thirdSmallest = secondSmallest;
+        // secondSmallest = Smallest;
+        // Smallest = array[index];
+        // }
+
+        // else if (array[index] > Smallest && array[index] < secondSmallest) {
+        // fivthSmallest = fourthSmallest;
+        // fourthSmallest = thirdSmallest;
+        // thirdSmallest = secondSmallest;
+        // secondSmallest = array[index];
+        // }
+
+        // else if (array[index] > secondSmallest && array[index] < thirdSmallest) {
+        // fivthSmallest=fourthSmallest;
+        // fourthSmallest = thirdSmallest;
+        // thirdSmallest = array[index];
+        // }
+
+        // else if (array[index] > thirdSmallest && array[index] < fourthSmallest) {
+        // fivthSmallest = fourthSmallest;
+        // fourthSmallest = array[index];
+
+        // } else if (array[index] > fourthSmallest && array[index] < fivthSmallest) {
+        // fivthSmallest=array[index];
+        // }
+        // }
+        // System.out.println("Smallest " + Smallest);
+        // System.out.println("secondSmallest " + secondSmallest);
+        // System.out.println("thirdSmallest " + thirdSmallest);
+        // System.out.println("fourthSmallest " + fourthSmallest);
+        // System.out.println("fivthSmallest "+fivthSmallest);
+
+        /* Move All Negative Numbers */
+
+        int arr[] = { 1, -2, 3, -4, 5, -6 };
+        int index = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] < 0) {
+                int temp = arr[index];
+                arr[index] = arr[i];
+                arr[i] = temp;
+
+                index++;
+
             }
 
-            else if (array[index] > secondSmallest && array[index] < thirdSmallest) {
-                fivthSmallest=fourthSmallest;
-                fourthSmallest = thirdSmallest;
-                thirdSmallest = array[index];
-            }
-
-            else if (array[index] > thirdSmallest && array[index] < fourthSmallest) {
-                fivthSmallest = fourthSmallest;
-                fourthSmallest = array[index];
-               
-
-
-            } else if (array[index] > fourthSmallest && array[index] < fivthSmallest) {
-                fivthSmallest=array[index];
-            }
         }
-        System.out.println("Smallest " + Smallest);
-        System.out.println("secondSmallest " + secondSmallest);
-        System.out.println("thirdSmallest " + thirdSmallest);
-        System.out.println("fourthSmallest " + fourthSmallest);
-        System.out.println("fivthSmallest "+fivthSmallest);
-
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print(arr[i] + " ");
+        }
     }
 }
