@@ -615,14 +615,34 @@ public class Practice {
         // System.out.println("Second Smallest = " + secondSmallest);
 
         /* Left Rotation By One */
-        int arr[] = { 10, 20, 30, 40, 50 };
-        int temp = arr[0];
-        for (int i = 0; i < arr.length - 1; i++) {
-            arr[i] = arr[i + 1];
+        // int arr[] = { 10, 20, 30, 40, 50 };
+        // int temp = arr[0];
+        // for (int i = 0; i < arr.length - 1; i++) {
+        // arr[i] = arr[i + 1];
+        // }
+        // arr[arr.length - 1] = temp;
+        // for (int i = 0; i < arr.length; i++) {
+        // System.out.print(arr[i] + " ");
+        // }
+
+        /* Third Smallest Distinct Element */
+
+        int arr[] = { 15, 8, 3, 12, 5, 3, 10, 8 };
+        int smallest = Integer.MAX_VALUE;
+        int secondSmallest = Integer.MAX_VALUE;
+        int thirdSmallest = Integer.MAX_VALUE;
+
+        for (int index = 0; index < arr.length; index++) {
+
+            if (arr[index] < smallest) {
+                thirdSmallest = secondSmallest;
+                secondSmallest = smallest;
+                smallest=arr[index];
+
+            }
         }
-        arr[arr.length - 1] = temp;
-        for (int i = 0; i < arr.length; i++) {
-            System.out.print(arr[i] + " ");
-        }
+        System.out.println("smallest "+smallest);
+        System.out.println("secondSmallest "+secondSmallest);
+        System.out.println("thirdSmallest "+thirdSmallest);
     }
 }
