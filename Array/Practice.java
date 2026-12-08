@@ -704,11 +704,8 @@ public class Practice {
                 int temp = arr[index];
                 arr[index] = arr[i];
                 arr[i] = temp;
-
                 index++;
-
             }
-
         }
         for (int i = 0; i < arr.length; i++) {
             System.out.print(arr[i] + " ");

@@ -16,9 +16,6 @@ public class Deep {
         Add1(r2);
         System.out.println(r2.a + ", " + r2.b);
         System.out.println(r3.a + ", " + r3.b);
-
-
-
     }
 
     static void Add(random r) {

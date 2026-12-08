@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Array",
+            "request": "launch",
+            "mainClass": "Rotation.Array",
+            "projectName": "java_a325078a"
+        },
+        {
+            "type": "java",
+            "name": "bitwise_opretions",
+            "request": "launch",
+            "mainClass": "bitwise_opretions",
+            "projectName": "java_a325078a"
+        },
+        {
+            "type": "java",
             "name": "shoring",
             "request": "launch",
             "mainClass": "Array.shoring",
