@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "rightRotation",
+            "request": "launch",
+            "mainClass": "arrayRotation.rightRotation",
+            "projectName": "java_a325078a"
+        },
+        {
+            "type": "java",
             "name": "Array",
             "request": "launch",
             "mainClass": "Rotation.Array",
