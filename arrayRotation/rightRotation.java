@@ -2,6 +2,8 @@ package arrayRotation;
 
 import java.util.Arrays;
 
+import javax.naming.directory.SearchControls;
+
 public class rightRotation {
     public static void main(String[] args) {
         // int arr[] = { 1, 2, 3, 4, 5, 3, 5, 4, 2 };
@@ -35,19 +37,35 @@ public class rightRotation {
         // System.out.print(arr[i] + " ");
         // }
 
-        int[] arr = { 0, 1, 0, 3, 12 };
-        int k = 0;
+        // int[] arr = { 0, 1, 0, 3, 12 };
+        // int k = 0;
 
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] != 0) {
-                arr[k] = arr[i];
-                k++;
+        // for (int i = 0; i < arr.length; i++) {
+        // if (arr[i] != 0) {
+        // arr[k] = arr[i];
+        // k++;
+        // }
+        // }
+        // while (k < arr.length) {
+        // arr[k] = 0;
+        // k++;
+        // }
+        // System.out.println(Arrays.toString(arr));
+
+        /** Second largest */
+        int[] array = { 10, 25, 8, 40, 30 };
+        int largest = Integer.MIN_VALUE;
+        int SecondLargest = Integer.MIN_VALUE;
+
+        for (int index = 0; index < array.length; index++) {
+            if (array[index] > largest) {
+                SecondLargest = largest;
+                largest = array[index];
+            } else if (array[index] < largest && array[index] > SecondLargest) {
+                SecondLargest=array[index];
             }
         }
-        while (k < arr.length) {
-            arr[k] = 0;
-            k++;
-        }
-        System.out.println(Arrays.toString(arr));
+        System.out.println(largest);
+        System.out.println(SecondLargest);
     }
 }
