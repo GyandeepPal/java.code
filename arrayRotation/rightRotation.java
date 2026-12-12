@@ -53,19 +53,44 @@ public class rightRotation {
         // System.out.println(Arrays.toString(arr));
 
         /** Second largest */
-        int[] array = { 10, 25, 8, 40, 30 };
+        // int[] array = { 10, 25, 8, 40, 30 };
+        // int largest = Integer.MIN_VALUE;
+        // int SecondLargest = Integer.MIN_VALUE;
+
+        // for (int index = 0; index < array.length; index++) {
+        // if (array[index] > largest) {
+        // SecondLargest = largest;
+        // largest = array[index];
+        // } else if (array[index] < largest && array[index] > SecondLargest) {
+        // SecondLargest=array[index];
+        // }
+        // }
+        // System.out.println("largest: "+largest);
+        // System.out.println("SecondLargest: "+SecondLargest);
+
+        int[] array = { 10, 25, 8, 40, 30, 50, 45 };
         int largest = Integer.MIN_VALUE;
-        int SecondLargest = Integer.MIN_VALUE;
+        int secondLargest = Integer.MIN_VALUE;
+        int thirdLargest = Integer.MIN_VALUE;
 
         for (int index = 0; index < array.length; index++) {
             if (array[index] > largest) {
-                SecondLargest = largest;
+                thirdLargest = secondLargest;
+                secondLargest = largest;
                 largest = array[index];
-            } else if (array[index] < largest && array[index] > SecondLargest) {
-                SecondLargest=array[index];
+            } else if (array[index] < largest && array[index] > secondLargest) {
+
+                thirdLargest = secondLargest;
+                secondLargest = array[index];
+
+            } else if (array[index] < largest && array[index] > thirdLargest) {
+
+                thirdLargest = array[index];
+
             }
         }
-        System.out.println(largest);
-        System.out.println(SecondLargest);
+        System.out.println("largest: " + largest);
+        System.out.println("secondLargest: " + secondLargest);
+        System.out.println("thirdLargest: " + thirdLargest);
     }
 }
