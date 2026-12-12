@@ -4,6 +4,8 @@ import java.util.Arrays;
 
 import javax.naming.directory.SearchControls;
 
+import Array.index;
+
 public class rightRotation {
     public static void main(String[] args) {
         // int arr[] = { 1, 2, 3, 4, 5, 3, 5, 4, 2 };
@@ -68,29 +70,48 @@ public class rightRotation {
         // System.out.println("largest: "+largest);
         // System.out.println("SecondLargest: "+SecondLargest);
 
-        int[] array = { 10, 25, 8, 40, 30, 50, 45 };
-        int largest = Integer.MIN_VALUE;
-        int secondLargest = Integer.MIN_VALUE;
-        int thirdLargest = Integer.MIN_VALUE;
+        // int[] array = { 10, 25, 8, 40, 30, 50, 45 };
+        // int largest = Integer.MIN_VALUE;
+        // int secondLargest = Integer.MIN_VALUE;
+        // int thirdLargest = Integer.MIN_VALUE;
 
-        for (int index = 0; index < array.length; index++) {
-            if (array[index] > largest) {
-                thirdLargest = secondLargest;
-                secondLargest = largest;
-                largest = array[index];
-            } else if (array[index] < largest && array[index] > secondLargest) {
+        // for (int index = 0; index < array.length; index++) {
+        // if (array[index] > largest) {
+        // thirdLargest = secondLargest;
+        // secondLargest = largest;
+        // largest = array[index];
+        // } else if (array[index] < largest && array[index] > secondLargest) {
 
-                thirdLargest = secondLargest;
-                secondLargest = array[index];
+        // thirdLargest = secondLargest;
+        // secondLargest = array[index];
 
-            } else if (array[index] < largest && array[index] > thirdLargest) {
+        // } else if (array[index] < largest && array[index] > thirdLargest) {
 
-                thirdLargest = array[index];
+        // thirdLargest = array[index];
+
+        // }
+        // }
+        // System.out.println("largest: " + largest);
+        // System.out.println("secondLargest: " + secondLargest);
+        // System.out.println("thirdLargest: " + thirdLargest);
+
+        int[] arr = { 20, 15, 20, 10, 15, 5 };
+
+        for (int i = 0; i < arr.length; i++) {
+            boolean duplicate = false;
+
+            for (int j = 0; j < i; j++) {
+                if (arr[i] == arr[j]) {
+                    duplicate = true;
+                    break;
+                }
 
             }
+            if (!duplicate) {
+                System.out.println(arr[i]);
+            }
         }
-        System.out.println("largest: " + largest);
-        System.out.println("secondLargest: " + secondLargest);
-        System.out.println("thirdLargest: " + thirdLargest);
+
+
     }
 }
