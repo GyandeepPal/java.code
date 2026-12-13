@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Two_Pointer",
+            "request": "launch",
+            "mainClass": "Pointer.Two_Pointer",
+            "projectName": "java_a325078a"
+        },
+        {
+            "type": "java",
             "name": "rightRotation",
             "request": "launch",
             "mainClass": "arrayRotation.rightRotation",
