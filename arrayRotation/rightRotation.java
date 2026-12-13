@@ -164,8 +164,6 @@ public class rightRotation {
                     // thirdLargest update
                     thirdLargest=arr[i];
                 }
-
-                thirdLargest = arr[i];
             }
         }
         System.out.println("largest: " + largest);
