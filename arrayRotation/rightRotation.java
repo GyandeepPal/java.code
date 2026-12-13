@@ -1,10 +1,10 @@
 package arrayRotation;
 
-import java.util.Arrays;
+// import java.util.Arrays;
 
-import javax.naming.directory.SearchControls;
+// import javax.naming.directory.SearchControls;
 
-import Array.index;
+// import Array.index;
 
 public class rightRotation {
     public static void main(String[] args) {
@@ -95,23 +95,43 @@ public class rightRotation {
         // System.out.println("secondLargest: " + secondLargest);
         // System.out.println("thirdLargest: " + thirdLargest);
 
-        int[] arr = { 20, 15, 20, 10, 15, 5 };
+        /** Distinct elements */
 
+        // int[] arr = { 20, 15, 20, 10, 15, 5 };
+
+        // for (int i = 0; i < arr.length; i++) {
+        // boolean duplicate = false;
+
+        // for (int j = 0; j < i; j++) {
+        // if (arr[i] == arr[j]) {
+        // duplicate = true;
+        // break;
+        // }
+
+        // }
+        // if (!duplicate) {
+        // System.out.println(arr[i]);
+        // }
+        // }
+
+        int[] arr = { 20, 15, 20, 10, 15, 5 };
+        int largest = Integer.MIN_VALUE;
         for (int i = 0; i < arr.length; i++) {
             boolean duplicate = false;
-
+            if (arr[i]>largest) {
+                largest=arr[i];
+            }
             for (int j = 0; j < i; j++) {
                 if (arr[i] == arr[j]) {
                     duplicate = true;
                     break;
                 }
-
             }
             if (!duplicate) {
-                System.out.println(arr[i]);
+                System.out.println(arr[i] + " ");
             }
         }
-
+        System.out.println("largest: "+largest);
 
     }
 }
