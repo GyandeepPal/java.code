@@ -53,7 +53,6 @@ public class rightRotation {
         // k++;
         // }
         // System.out.println(arrs.toString(arr));
-
         /** Second largest */
         // int[] arr = { 10, 25, 8, 40, 30 };
         // int largest = Integer.MIN_VALUE;
@@ -133,42 +132,42 @@ public class rightRotation {
         // }
         // System.out.println("largest: "+largest);
 
-        int[] arr = { 20, 15, 20, 10, 15, 5 };
-        int largest = Integer.MIN_VALUE;
-        int secondLargest = Integer.MIN_VALUE;
-        int thirdLargest = Integer.MIN_VALUE;
-        for (int i = 0; i < arr.length; i++) {
-            boolean duplicate = false;
+        // int[] arr = { 20, 15, 20, 10, 15, 5 };
+        // int largest = Integer.MIN_VALUE;
+        // int secondLargest = Integer.MIN_VALUE;
+        // int thirdLargest = Integer.MIN_VALUE;
+        // for (int i = 0; i < arr.length; i++) {
+        //     boolean duplicate = false;
 
-            for (int j = 0; j < i; j++) {
-                if (arr[i] == arr[j]) {
-                    duplicate = true;
-                    break;
-                }
-            }
+        //     for (int j = 0; j < i; j++) {
+        //         if (arr[i] == arr[j]) {
+        //             duplicate = true;
+        //             break;
+        //         }
+        //     }
 
-            if (!duplicate) {
+        //     if (!duplicate) {
 
-                if (arr[i] > largest) {
-                    // largest update
-                    thirdLargest=secondLargest;
-                    secondLargest=largest;
-                    largest=arr[i];
+        //         if (arr[i] > largest) {
+        //             // largest update
+        //             thirdLargest=secondLargest;
+        //             secondLargest=largest;
+        //             largest=arr[i];
 
-                } else if (arr[i] > secondLargest) {
-                    // secondLargest update
-                    thirdLargest=secondLargest;
-                    secondLargest=arr[i];
+        //         } else if (arr[i] > secondLargest) {
+        //             // secondLargest update
+        //             thirdLargest=secondLargest;
+        //             secondLargest=arr[i];
 
-                } else if (arr[i] > thirdLargest) {
-                    // thirdLargest update
-                    thirdLargest=arr[i];
-                }
-            }
-        }
-        System.out.println("largest: " + largest);
-        System.out.println("secondLargest: " + secondLargest);
-        System.out.println("thirdLargest: " + thirdLargest);
+        //         } else if (arr[i] > thirdLargest) {
+        //             // thirdLargest update
+        //             thirdLargest=arr[i];
+        //         }
+        //     }
+        // }
+        // System.out.println("largest: " + largest);
+        // System.out.println("secondLargest: " + secondLargest);
+        // System.out.println("thirdLargest: " + thirdLargest);
 
     }
 }
