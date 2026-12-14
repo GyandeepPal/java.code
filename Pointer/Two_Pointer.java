@@ -19,26 +19,59 @@ public class Two_Pointer {
         // }
 
         /* Sum of two pointer */
-        int[] arr = { 2, 3, 5, 7, 9 };
-        int target = 12;
+        // int[] arr = { 2, 3, 5, 7, 9 };
+        // int target = 12;
 
-        int left = 0;
-        int right = arr.length - 1;
+        // int left = 0;
+        // int right = arr.length - 1;
 
-        while (left < right) {
-            int sum = arr[left] + arr[right];
+        // while (left < right) {
+        // int sum = arr[left] + arr[right];
 
-            if (sum == target) {
-                // Pair found
-                System.out.println(arr[left] + " + " + arr[right] + " = " + target);
-                break;
+        // if (sum == target) {
+        // // Pair found
+        // System.out.println(arr[left] + " + " + arr[right] + " = " + target);
+        // break;
 
-            } else if (sum < target) {
-                left++;
-            } else {
-                right--;
+        // } else if (sum < target) {
+        // // move from left
+        // left++;
+        // } else {
+        // // move from right
+        // right--;
+        // }
+        // }
+
+        /* Remove Duplicates from Sorted Array */
+        // int[] arr = { 1, 1, 2, 2, 3, 3, 4, 5, 5 };
+
+        // for (int i = 0; i < arr.length; i++) {
+        // boolean Duplicates = false;
+
+        // for (int j = 0; j < i; j++) {
+        // if (arr[i] == arr[j]) {
+
+        // Duplicates = true;
+        // break;
+        // }
+        // }
+
+        // if (!Duplicates) {
+        // System.out.println(arr[i]);
+        // }
+        // }
+
+        int[] arr = { 1, 1, 2, 2, 3, 3, 4, 5, 5 };
+
+        int i = 0;
+
+        for (int j = 1; j < arr.length; j++) {
+
+            if (arr[i] != arr[j]) {
+                i++;
+                arr[i] = arr[j];
             }
         }
-
+        System.out.println(i);
     }
 }
