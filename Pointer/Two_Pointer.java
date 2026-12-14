@@ -75,15 +75,33 @@ public class Two_Pointer {
         // System.out.println(i);
 
         /* Move All Zeros to End */
-        int[] arr = { 0, 1, 0, 3, 12 };
-        for (int i = 0; i < arr.length; i++) {
+        // int[] arr = { 0, 1, 0, 3, 12 };
+        // for (int i = 0; i < arr.length; i++) {
 
-            for (int j = 0; j < i; j++) {
-                if (arr[i] == 0) {
-                   System.out.println(arr[i]);
-                }
+        // for (int j = 0; j < i; j++) {
+        // if (arr[i] == 0) {
+        // System.out.println(arr[i]);
+        // }
+        // }
+
+        // }
+
+        /* Move All Zeros to End */
+        int[] arr = { 0, 1, 0, 3, 12 };
+        int i = 0;
+
+        for (int j = 0; j < arr.length; j++) {
+            if (arr[j] != 0) {
+                arr[i] = arr[j];
+                i++;
             }
-           
+        }
+        while (i < arr.length) {
+            arr[i] = 0;
+            i++;
+        }
+        for (int k = 0; k < arr.length; k++) {
+            System.out.print(arr[k] + " ");
         }
     }
 }
