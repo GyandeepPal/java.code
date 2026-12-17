@@ -87,21 +87,37 @@ public class Two_Pointer {
         // }
 
         /* Move All Zeros to End */
-        int[] arr = { 0, 1, 0, 3, 12 };
-        int i = 0;
+        // int[] arr = { 0, 1, 0, 3, 12 };
+        // int i = 0;
 
+        // for (int j = 0; j < arr.length; j++) {
+        // if (arr[j] != 0) {
+        // arr[i] = arr[j];
+        // i++;
+        // }
+        // }
+        // while (i < arr.length) {
+        // arr[i] = 0;
+        // i++;
+        // }
+        // for (int k = 0; k < arr.length; k++) {
+        // System.out.print(arr[k] + " ");
+        // }
+
+        /* Remove Element from Array */
+
+        int[] arr = { 3, 2, 2, 3, 4, 2, 5 };
+        int val = 2;
+        int i = 0;
         for (int j = 0; j < arr.length; j++) {
-            if (arr[j] != 0) {
+            if (arr[j] != val) {
+                // tumhara code
                 arr[i] = arr[j];
                 i++;
             }
         }
-        while (i < arr.length) {
-            arr[i] = 0;
-            i++;
-        }
-        for (int k = 0; k < arr.length; k++) {
-            System.out.print(arr[k] + " ");
+        for (int j = 0; j < i; j++) {
+            System.out.println(arr[j]);
         }
     }
 }
