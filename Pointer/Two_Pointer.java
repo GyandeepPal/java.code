@@ -106,18 +106,47 @@ public class Two_Pointer {
 
         /* Remove Element from Array */
 
-        int[] arr = { 3, 2, 2, 3, 4, 2, 5 };
-        int val = 2;
-        int i = 0;
-        for (int j = 0; j < arr.length; j++) {
-            if (arr[j] != val) {
-                // tumhara code
-                arr[i] = arr[j];
-                i++;
+        // int[] arr = { 3, 2, 2, 3, 4, 2, 5 };
+        // int val = 2;
+        // int i = 0;
+        // for (int j = 0; j < arr.length; j++) {
+        // if (arr[j] != val) {
+        // // tumhara code
+        // arr[i] = arr[j];
+        // i++;
+        // }
+        // }
+        // for (int j = 0; j < i; j++) {
+        // System.out.println(arr[j]);
+        // }
+
+        /* Move Negative Numbers to One Side */
+
+        int[] arr = { 2, -4, 5, -1, 3, -7 };
+
+        int left = 0;
+        int right = arr.length - 1;
+
+        while (left < right) {
+
+            if (arr[left] < 0) {
+                left++;
+            } else if (arr[right] >= 0) {
+                right--;
+            } else {
+                int temp = arr[left];
+                arr[left] = arr[right];
+                arr[right] = temp;
+
+                left++;
+                right--;
             }
         }
-        for (int j = 0; j < i; j++) {
-            System.out.println(arr[j]);
+
+        // Print array
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print(arr[i] + " ");
         }
     }
+
 }
