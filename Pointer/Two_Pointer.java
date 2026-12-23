@@ -122,31 +122,43 @@ public class Two_Pointer {
 
         /* Move Negative Numbers to One Side */
 
-        int[] arr = { 2, -4, 5, -1, 3, -7 };
+        // int[] arr = { 2, -4, 5, -1, 3, -7 };
 
-        int left = 0;
-        int right = arr.length - 1;
+        // int left = 0;
+        // int right = arr.length - 1;
 
-        while (left < right) {
+        // while (left < right) {
 
-            if (arr[left] < 0) {
-                left++;
-            } else if (arr[right] >= 0) {
-                right--;
-            } else {
-                int temp = arr[left];
-                arr[left] = arr[right];
-                arr[right] = temp;
+        // if (arr[left] < 0) {
+        // left++;
+        // } else if (arr[right] >= 0) {
+        // right--;
+        // } else {
+        // int temp = arr[left];
+        // arr[left] = arr[right];
+        // arr[right] = temp;
 
-                left++;
-                right--;
-            }
-        }
+        // left++;
+        // right--;
+        // }
+        // }
 
-        // Print array
-        for (int i = 0; i < arr.length; i++) {
-            System.out.print(arr[i] + " ");
-        }
+        // // Print array
+        // for (int i = 0; i < arr.length; i++) {
+        // System.out.print(arr[i] + " ");
+        // }
+
+        // int x = 5;
+        // int v = x++ + ++x;
+        // System.out.println(x);
+        // System.out.println(v);
+
+        int x = 5;
+        int v = x++ + ++x;
+
+        System.out.println(x);
+        System.out.println(v);
+
     }
 
 }
