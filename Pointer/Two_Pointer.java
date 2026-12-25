@@ -159,12 +159,16 @@ public class Two_Pointer {
         // System.out.println(x);
         // System.out.println(v);
 
-        int x = 5;
-        int y = x++ + ++x + x++;
+        // int x = 5;
+        // int y = x++ + ++x + x++;
 
+        // System.out.println(x); 
+        // System.out.println(y);
+
+        int x =3;
+        int y = x++ + ++x;
         System.out.println(x);
         System.out.println(y);
-
     }
 
 }
