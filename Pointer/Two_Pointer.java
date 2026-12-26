@@ -162,13 +162,40 @@ public class Two_Pointer {
         // int x = 5;
         // int y = x++ + ++x + x++;
 
-        // System.out.println(x); 
+        // System.out.println(x);
         // System.out.println(y);
 
-        int x =3;
-        int y = x++ + ++x;
-        System.out.println(x);
-        System.out.println(y);
+        // int x =3;
+        // int y = x++ + ++x + x++;
+        // System.out.println(x);
+        // System.out.println(y);
+
+        /* Sort Array of 0s, 1s and 2s */
+        int[] arr = { 2, 0, 1, 2, 1, 0 };
+        int low = 0;
+        int mid = 0;
+        int high = arr.length - 1;
+        while (mid <= high) {
+            if (arr[mid] == 0) {
+                int temp = arr[low];
+                arr[low] = arr[mid];
+                arr[mid] = temp;
+
+                low++;
+                mid++;
+            } else if (arr[mid] == 1) {
+                mid++;
+            } else {
+                int temp = arr[mid];
+                arr[mid] = arr[high];
+                arr[high] = temp;
+                high--;
+
+            }
+        }
+        for (int i = 0; i < arr.length; i++) {
+            System.out.println(arr[i]+" ");
+        }
     }
 
 }
